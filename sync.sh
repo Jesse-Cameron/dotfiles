@@ -2,13 +2,16 @@
 
 set -ex
 
-stow -v p10k
-stow -v tmux
-stow -v aliases
-stow -v --adopt git
+stow -vv p10k
+stow -vv tmux
+stow -vv aliases
+stow -vv --adopt git
 if [ ! -d "$HOME"/.scripts ]; then
   mkdir "$HOME"/.scripts;
 fi
-stow -v --target="$HOME"/.scripts scripts  
-stow -v --adopt zsh
-stow -vv--adopt --target="$HOME"/.config/ghostty/ ghostty
+stow -vv --target="$HOME"/.scripts scripts  
+stow -vv zsh
+if [ ! -d "$HOME"/.config/ghostty ]; then
+  mkdir "$HOME"/.config/ghostty;
+fi
+stow -vv --adopt --target="$HOME"/.config/ghostty/ ghostty
