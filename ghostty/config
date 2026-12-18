@@ -42,10 +42,16 @@
 # # Just for example:
 # resize-overlay-duration = 4s 200ms
 
+# quick terminal
+
+quick-terminal-position = center
+keybind = super+shift+,=toggle_quick_terminal
+
 # keybinds
 
 keybind = ctrl+v=paste_from_clipboard
 keybind = performable:ctrl+c=copy_to_clipboard
+keybind = super+shift+e=new_split:down
 
 # visuals
 
